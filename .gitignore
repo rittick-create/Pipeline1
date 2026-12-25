@@ -1,4 +1,5 @@
 # Local datasets and independent reference repositories
+/chexpert/
 /symile-mimic/
 /Pacx mae original/
 /DrFusePipeline/
@@ -24,3 +25,32 @@ checkpoints/
 *.npy
 *.npz
 *.safetensors
+
+# Keep datasets, model weights, and generated experiment outputs local
+runs/
+runs_*/
+cache/
+outputs/
+output/
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.parquet
+*.csv
+*.dcm
+*.dicom
+*.hea
+*.dat
+*.mat
+*.bin
+*.onnx
+.DS_Store
+
+# Independently cloned upstream references (pipeline copies live in third_party)
+/diffusion_model/
+/ecgfounder/
+/jfhealthcare/reference/

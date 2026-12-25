@@ -1,0 +1,8 @@
+runs/
+features/
+__pycache__/
+.ipynb_checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.npy

@@ -1,0 +1,16 @@
+# Core runtime for the supported Pipeline1_v2 entry points.
+torch==2.8.0
+torchvision==0.23.0
+lightning==2.5.5
+torchmetrics==1.8.2
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+pillow==11.3.0
+opencv-python-headless==4.10.0.84
+
+# Results notebook.
+matplotlib==3.10.7
+jupyterlab>=4,<5
+ipykernel>=6,<7

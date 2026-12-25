@@ -1,0 +1,31 @@
+{
+  "pretrained_ecg_tokens": [
+    1,
+    20,
+    1024
+  ],
+  "condition_shape": [
+    1,
+    21,
+    1024
+  ],
+  "production_noise_output": [
+    1,
+    16,
+    1024
+  ],
+  "hidden_width": 1024,
+  "pretrained_JF_map": [
+    1,
+    1024,
+    16,
+    16
+  ],
+  "spatial_targets": [
+    1,
+    16,
+    1024
+  ],
+  "pooled_spatial_matches_original_global_average": true,
+  "scope": "Strict pretrained loads and synthetic CPU forwards only; no clinical data or training."
+}

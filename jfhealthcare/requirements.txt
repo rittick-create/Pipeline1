@@ -1,0 +1,2 @@
+# Add to the existing symile-drfuse environment.
+opencv-python-headless==4.10.0.84
